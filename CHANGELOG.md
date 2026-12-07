@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.10.1](https://github.com/ZeroGachis/debezium-alpine/compare/v3.10.0...v3.10.1) (2026-12-07)
+
+
+### Miscellaneous Chores
+
+* **deps:** update zerogachis/.github action to v7 ([f6f920b](https://github.com/ZeroGachis/debezium-alpine/commit/f6f920bfd215c7b85390ce6f2b5250ae018bab06))
+* **deps:** update zerogachis/.github action to v7 ([2754e6c](https://github.com/ZeroGachis/debezium-alpine/commit/2754e6cacf99d1e00febf0b11e50a0897e7d9414))
+
 ## [3.10.0](https://github.com/ZeroGachis/debezium-alpine/compare/v3.9.0...v3.10.0) (2026-11-05)
 
 
